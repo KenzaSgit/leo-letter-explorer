@@ -61,10 +61,6 @@ To open the gate at the end of each level, Leo must build the right words.
 3. In GDevelop, choose **Open a project** and select `leo-letter-explorer.json`.
 4. Press **Preview** to play.
 
-```bash
-git clone https://github.com/YOUR_USERNAME/leo-letter-explorer.git
-```
-
 ## Project structure
 
 ```
